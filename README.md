@@ -1,8 +1,8 @@
 # Lantern & Lens — Spot the Difference
 
 [![make.fun competition](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![rank](https://make.fun/badge/mamamuda-wikwik/best-spot-the-difference-game-01/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
-[![reward](https://make.fun/badge/mamamuda-wikwik/best-spot-the-difference-game-01/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/mamamuda-wikwik/best-spot-the-difference-game-01/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/mamamuda-wikwik/best-spot-the-difference-game-01/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
 
 Two pictures, a handful of quiet lies. **Lantern & Lens** is a
 spot-the-difference hunt across three hand-painted-by-code scenes — a moonlit
